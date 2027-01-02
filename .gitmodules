@@ -1,7 +1,7 @@
 [submodule "cliproxyapi"]
 	path = cliproxyapi
 	url = https://github.com/router-for-me/CLIProxyAPI.git
-	branch = v8.2.0
+	branch = v8.2.1
 	shallow = true
 
 [submodule "catalog/upstream"]
